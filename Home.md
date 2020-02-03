@@ -48,7 +48,9 @@
 
 `accumulate(a, a + n, 0)`
 
-## 5. 이진 탐색 알고리즘
+## 5. 필수 알고리즘들
+
+# 5.1. 이진 탐색 알고리즘
 
 <pre><code>
 int BSearch(int arr[], int target) {
@@ -69,3 +71,9 @@ int BSearch(int arr[], int target) {
     return -1;
 }
 </code></pre>
+
+## 6. 입력 처리
+
+### 6.1. 문자열을 입력받지만 하나하나 따로 처리하고 싶을 때
+
+`getc(stdin)`을 활용하면 한글자씩 입력받아 `char`형으로 받을 수 있다.
