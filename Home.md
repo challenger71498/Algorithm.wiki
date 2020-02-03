@@ -47,3 +47,25 @@
 배열의 총 합은 `<numeric>` 헤더 파일을 include한 후 `accumulate()` 함수를 사용한다.
 
 `accumulate(a, a + n, 0)`
+
+## 5. 이진 탐색 알고리즘
+
+<pre><code>
+int BSearch(int arr[], int target) {
+    int low = 0;
+    int high = arr.length - 1;
+    int mid;
+
+    while(low <= high) {
+        mid = (low + high) / 2;
+
+        if (arr[mid] == target)
+            return mid;
+        else if (arr[mid] > target)
+            high = mid - 1;
+        else
+            low = mid + 1;
+    }
+    return -1;
+}
+</code></pre>
