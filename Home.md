@@ -50,7 +50,7 @@
 
 ## 5. 필수 알고리즘들
 
-# 5.1. 이진 탐색 알고리즘
+### 5.1. 이진 탐색 알고리즘:star:
 
 <pre><code>
 int BSearch(int arr[], int target) {
