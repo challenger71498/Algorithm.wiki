@@ -48,9 +48,7 @@ int main() {
     string a, b;
     cin >> a >> b;
     
-    //cout << "  " << b << '\n';
     for(int i = 0; i < a.size(); ++i) {
-        //cout << a[i] << ' ';
         for(int j = 0; j < b.size(); ++j) {
             if(a[i] == b[j]) {
                 arr[j + 1] = pre[j] + 1;
@@ -58,16 +56,12 @@ int main() {
             else {
                 arr[j + 1] = max(arr[j], pre[j + 1]);
             }
-            //cout << arr[j + 1];
         }
-        //cout << '\n';
         
         for(int j = 0; j < 1001; ++j) {
             pre[j] = arr[j];
         }
     }
-    //cout << '\n';
-
     cout << arr[b.size()] << '\n';
 }
 
