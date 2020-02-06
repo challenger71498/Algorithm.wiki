@@ -32,5 +32,43 @@ LCS는 2개의 String을 비교하여 최장 공통 부분 문자열을 구해�
 
 # 전체 코드
 <pre><code>
-code here
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;algorithm&gt;
+
+using namespace std;
+
+int pre[1001];
+int arr[1001];
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    string a, b;
+    cin >> a >> b;
+    
+    //cout << "  " << b << '\n';
+    for(int i = 0; i < a.size(); ++i) {
+        //cout << a[i] << ' ';
+        for(int j = 0; j < b.size(); ++j) {
+            if(a[i] == b[j]) {
+                arr[j + 1] = pre[j] + 1;
+            }
+            else {
+                arr[j + 1] = max(arr[j], pre[j + 1]);
+            }
+            //cout << arr[j + 1];
+        }
+        //cout << '\n';
+        
+        for(int j = 0; j < 1001; ++j) {
+            pre[j] = arr[j];
+        }
+    }
+    //cout << '\n';
+
+    cout << arr[b.size()] << '\n';
+}
+
 </code></pre>
